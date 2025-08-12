@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+cohere
+PyPDF2
+python-docx
+python-multipart
+pyt
